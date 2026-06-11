@@ -1,0 +1,44 @@
+# ===== Konfigurasi tools / editor (tidak berhubungan dengan proyek) =====
+.claude/
+.vscode/
+.idea/
+*.code-workspace
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# ===== File output yang dihasilkan otomatis (bisa di-generate ulang) =====
+output_pipeline.png
+hasil_semua_gambar.png
+
+# ===== Sistem operasi =====
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+# macOS
+.DS_Store
+.AppleDouble
+# Linux
+*~
+.directory
+
+# ===== Lain-lain =====
+*.log
+*.tmp
+*.bak
